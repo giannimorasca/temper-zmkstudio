@@ -260,7 +260,7 @@
         fun_layer {
             bindings = <
 &bootloader     &none  &none                 &none                 &studio_unlock    &kp C_VOLUME_UP  &kp C_VOLUME_DOWN  &kp K_MUTE      &kp F11  &kp F12
-&none           &none  &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &bt BT_SEL 0      &kp K_PREV       &kp C_PAUSE        &kp LC(C_NEXT)  &none    &none
+&sl 6           &none  &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &bt BT_SEL 0      &kp K_PREV       &kp C_PAUSE        &kp LC(C_NEXT)  &none    &none
 &bt BT_CLR_ALL  &none  &none                 &to 5                 &bt BT_DISC 0     &none            &none              &none           &none    &none
                        &kp LEFT_SHIFT        &kp SPACE             &u_lt 1 TAB       &u_lt 2 ENTER    &kp BACKSPACE      &trans
             >;
@@ -270,13 +270,35 @@
 
         qwerty_layer {
             bindings = <
+&none  &none  &none           &none      &none          &none          &none          &none  &none  &none
+&none  &none  &none           &none      &none          &none          &none          &none  &none  &none
+&none  &none  &none           &none      &none          &none          &none          &none  &none  &none
+              &kp LEFT_SHIFT  &kp SPACE  &u_lt 1 TAB    &u_lt 2 ENTER  &kp BACKSPACE  &to 0
+            >;
+
+            label = "Qwerty";
+        };
+
+        uni_layer {
+            bindings = <
 &none  &none  &none  &none  &none    &none  &none  &none  &none  &none
 &none  &none  &none  &none  &none    &none  &none  &none  &none  &none
 &none  &none  &none  &none  &none    &none  &none  &none  &none  &none
               &none  &none  &none    &none  &none  &to 0
             >;
 
-            label = "Qwerty";
+            label = "Unicode";
+        };
+
+        fun-fun_layer {
+            bindings = <
+&kp F1   &kp F2   &kp F3          &kp F4     &kp F5         &kp F6         &kp F7         &kp F8  &kp F9  &kp F10
+&kp F11  &kp F12  &none           &none      &none          &none          &none          &none   &none   &none
+&none    &none    &none           &none      &none          &none          &none          &none   &none   &none
+                  &kp LEFT_SHIFT  &kp SPACE  &u_lt 1 TAB    &u_lt 2 ENTER  &kp BACKSPACE  &to 0
+            >;
+
+            label = "Fun Fun";
         };
     };
 };
