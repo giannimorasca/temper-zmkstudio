@@ -281,10 +281,10 @@
 
         uni_layer {
             bindings = <
-&none  &none  &none  &none  &none    &none  &none  &none  &none  &none
-&none  &none  &none  &none  &none    &none  &none  &none  &none  &none
-&none  &none  &none  &none  &none    &none  &none  &none  &none  &none
-              &none  &none  &none    &none  &none  &to 0
+&none  &none  &none           &none      &none          &none          &none          &none  &none  &none
+&none  &none  &none           &none      &none          &none          &none          &none  &none  &none
+&none  &none  &none           &none      &none          &none          &none          &none  &none  &none
+              &kp LEFT_SHIFT  &kp SPACE  &u_lt 1 TAB    &u_lt 2 ENTER  &kp BACKSPACE  &to 0
             >;
 
             label = "Unicode";
