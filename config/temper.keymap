@@ -178,9 +178,9 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings =
-                <&kp LC(LS(U)) &kp N0 &kp N0 &kp E &kp N0 &kp ENTER>,
                 <&macro_tap_time 30>,
-                <&macro_wait_time 30>;
+                <&macro_wait_time 30>,
+                <&kp LC(LS(U)) &kp N0 &kp N0 &kp E &kp N0 &kp ENTER>;
 
             label = "UNICODE_GRAVE_A";
         };
@@ -189,9 +189,9 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings =
-                <&kp LC(LS(U)) &kp N0 &kp N0 &kp F &kp N9 &kp ENTER>,
                 <&macro_tap_time 30>,
-                <&macro_wait_time 30>;
+                <&macro_wait_time 30>,
+                <&kp LC(LS(U)) &kp N0 &kp N0 &kp F &kp N9 &kp ENTER>;
 
             label = "UNICODE_GRAVE_U";
         };
@@ -200,9 +200,9 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings =
-                <&kp LC(LS(U)) &kp N0 &kp N0 &kp E &kp N8 &kp ENTER>,
                 <&macro_tap_time 30>,
-                <&macro_wait_time 30>;
+                <&macro_wait_time 30>,
+                <&kp LC(LS(U)) &kp N0 &kp N0 &kp E &kp N8 &kp ENTER>;
 
             label = "UNICODE_GRAVE_E";
         };
@@ -211,9 +211,9 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings =
-                <&kp LC(LS(U)) &kp N0 &kp N0 &kp E &kp C &kp ENTER>,
                 <&macro_tap_time 30>,
-                <&macro_wait_time 30>;
+                <&macro_wait_time 30>,
+                <&kp LC(LS(U)) &kp N0 &kp N0 &kp E &kp C &kp ENTER>;
 
             label = "UNICODE_GRAVE_I";
         };
@@ -222,9 +222,9 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings =
-                <&kp LC(LS(U)) &kp N0 &kp N0 &kp F &kp NUMBER_2 &kp ENTER>,
                 <&macro_tap_time 30>,
-                <&macro_wait_time 30>;
+                <&macro_wait_time 30>,
+                <&kp LC(LS(U)) &kp N0 &kp N0 &kp F &kp NUMBER_2 &kp ENTER>;
 
             label = "UNICODE_GRAVE_O";
         };
@@ -233,9 +233,9 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings =
-                <&kp LC(LS(U)) &kp NUMBER_2 &kp N0 &kp A &kp C &kp ENTER>,
                 <&macro_tap_time 30>,
-                <&macro_wait_time 30>;
+                <&macro_wait_time 30>,
+                <&kp LC(LS(U)) &kp NUMBER_2 &kp N0 &kp A &kp C &kp ENTER>;
 
             label = "UNICODE_EUR_SYM";
         };
@@ -244,9 +244,9 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings =
-                <&kp LC(LS(U)) &kp N0 &kp NUMBER_2 &kp C &kp N9 &kp ENTER &kp BACKSLASH &kp UNDERSCORE &kp LEFT_PARENTHESIS &kp LC(LS(U)) &kp NUMBER_3 &kp N0 &kp C &kp NUMBER_4 &kp ENTER &kp RIGHT_PARENTHESIS &kp UNDERSCORE &kp SLASH &kp LC(LS(U)) &kp N0 &kp NUMBER_2 &kp C &kp N9 &kp ENTER>,
                 <&macro_tap_time 30>,
-                <&macro_tap_time 30>;
+                <&macro_wait_time 30>,
+                <&kp LC(LS(U)) &kp N0 &kp NUMBER_2 &kp C &kp N9 &kp ENTER &kp BACKSLASH &kp UNDERSCORE &kp LEFT_PARENTHESIS &kp LC(LS(U)) &kp NUMBER_3 &kp N0 &kp C &kp NUMBER_4 &kp ENTER &kp RIGHT_PARENTHESIS &kp UNDERSCORE &kp SLASH &kp LC(LS(U)) &kp N0 &kp NUMBER_2 &kp C &kp N9 &kp ENTER>;
 
             label = "UNICODE_SHRUG_KAO";
         };
@@ -278,7 +278,7 @@
         lctrl_lalt {
             bindings = <&dht_lctrl_lalt>;
             key-positions = <31 30>;
-            require-prior-idle-ms = <50>;
+            require-prior-idle-ms = <30>;
         };
 
         ptt {
@@ -358,7 +358,7 @@
         fun_layer {
             bindings = <
 &bootloader     &none  &none                 &none                 &studio_unlock    &kp C_VOLUME_UP  &kp C_VOLUME_DOWN  &kp K_MUTE      &kp F11  &kp F12
-&sl 6           &none  &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &bt BT_SEL 0      &kp K_PREV       &kp C_PAUSE        &kp LC(C_NEXT)  &none    &none
+&sl 6           &none  &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &bt BT_SEL 0      &kp K_PREV       &kp C_PAUSE        &kp LC(C_NEXT)  &none    &bootloader
 &bt BT_CLR_ALL  &none  &none                 &to 5                 &bt BT_DISC 0     &none            &none              &none           &none    &to 7
                        &kp LEFT_SHIFT        &kp SPACE             &u_lt 1 TAB       &u_lt 2 ENTER    &kp BACKSPACE      &trans
             >;
