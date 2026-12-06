@@ -289,6 +289,8 @@
 &kp Z  &kp X  &kp C           &kp D      &kp V          &kp K        &kp H          &kp COMMA                  &kp PERIOD  &kp SLASH
               &kp LEFT_SHIFT  &kp SPACE  &u_lt 1 TAB    &u_lt 2 RET  &kp BACKSPACE  &tap_layer_hold_layer 4 3
             >;
+
+            label = "Giuk :3";
         };
 
         mov_layer {
