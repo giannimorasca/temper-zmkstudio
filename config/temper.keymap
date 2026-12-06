@@ -118,6 +118,24 @@
             #binding-cells = <2>;
             tapping-term-ms = <200>;
         };
+
+        double_hold_tap: double_hold_tap {
+            compatible = "zmk,behavior-hold-tap";
+            label = "DOUBLE_HOLD_TAP";
+            bindings = <&kp>, <&none>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <100>;
+        };
+
+        dht_lctrl_lalt: dht_lctrl_lalt {
+            compatible = "zmk,behavior-tap-dance";
+            label = "DHT_LCTRL_LALT";
+            #binding-cells = <0>;
+            bindings =
+                <&double_hold_tap LCTRL 0>,
+                <&double_hold_tap LEFT_ALT 0>;
+        };
     };
 
     macros {
@@ -180,8 +198,8 @@
             key-positions = <32 31>;
         };
 
-        l_ctrl {
-            bindings = <&kp LCTRL>;
+        lctrl_lalt {
+            bindings = <&dht_lctrl_lalt>;
             key-positions = <31 30>;
         };
 
@@ -292,10 +310,10 @@
 
         fun-fun_layer {
             bindings = <
-&kp F1       &kp F2       &kp F3          &kp F4     &kp F5         &kp F6         &kp F7         &kp F8         &kp F9         &kp F10
-&bt_0_clear  &bt_1_clear  &bt_2           &bt_3      &bt_4          &bt BT_SEL 0   &bt BT_SEL 1   &bt BT_SEL 2   &bt BT_SEL 3   &bt BT_SEL 4
-&bt BT_CLR   &kp F11      &kp F12         &none      &none          &bt BT_DISC 0  &bt BT_DISC 1  &bt BT_DISC 2  &bt BT_DISC 3  &bt BT_DISC 4
-                          &kp LEFT_SHIFT  &kp SPACE  &u_lt 1 TAB    &u_lt 2 ENTER  &kp BACKSPACE  &to 0
+&kp F1       &kp F2       &kp F3          &kp F4       &kp F5         &kp F6         &kp F7         &kp F8         &kp F9         &kp F10
+&bt_0_clear  &bt_1_clear  &bt_2_clear     &bt_3_clear  &bt_4_clear    &bt BT_SEL 0   &bt BT_SEL 1   &bt BT_SEL 2   &bt BT_SEL 3   &bt BT_SEL 4
+&bt BT_CLR   &kp F11      &kp F12         &none        &none          &bt BT_DISC 0  &bt BT_DISC 1  &bt BT_DISC 2  &bt BT_DISC 3  &bt BT_DISC 4
+                          &kp LEFT_SHIFT  &kp SPACE    &u_lt 1 TAB    &u_lt 2 ENTER  &kp BACKSPACE  &to 0
             >;
 
             label = "Fun Fun";
