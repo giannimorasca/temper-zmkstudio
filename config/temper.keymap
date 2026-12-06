@@ -295,10 +295,10 @@
 
         mov_layer {
             bindings = <
-&kp PRINTSCREEN  &none     &none           &none      &kp LC(PAGE_DOWN)    &kp PG_UP      &mkp LCLK       &right_middle_click_behavior  &msc SCRL_UP  &msc SCRL_DOWN
-&kp LEFT         &kp DOWN  &kp UP          &kp RIGHT  &kp LC(W)            &none          &mmv MOVE_LEFT  &mmv MOVE_DOWN                &mmv MOVE_UP  &mmv MOVE_RIGHT
-&none            &none     &none           &none      &kp LC(PG_UP)        &kp PG_DN      &none           &none                         &none         &none
-                           &kp LEFT_SHIFT  &kp SPACE  &kp TAB              &u_lt 2 ENTER  &kp BACKSPACE   &trans
+&kp PRINTSCREEN  &none     &none           &none      &kp LC(PAGE_DOWN)    &kp PG_UP      &mkp LCLK             &right_middle_click_behavior  &msc SCRL_UP  &msc SCRL_DOWN
+&kp LEFT         &kp DOWN  &kp UP          &kp RIGHT  &kp LC(W)            &none          &mmv MOVE_LEFT        &mmv MOVE_DOWN                &mmv MOVE_UP  &mmv MOVE_RIGHT
+&none            &none     &none           &none      &kp LC(PG_UP)        &kp PG_DN      &kp LC(LEFT_BRACKET)  &kp LC(RIGHT_BRACKET)         &none         &none
+                           &kp LEFT_SHIFT  &kp SPACE  &kp TAB              &u_lt 2 ENTER  &kp BACKSPACE         &trans
             >;
 
             label = "Mov";
