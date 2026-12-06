@@ -173,6 +173,55 @@
             wait-ms = <0>;
             bindings = <&bt BT_SEL 4 &bt BT_CLR>;
         };
+
+        unicode_grave_a: unicode_grave_a {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LC(LS(U)) &kp N0 &kp N0 &kp E &kp N0 &kp ENTER>;
+            label = "UNICODE_GRAVE_A";
+        };
+
+        unicode_grave_u: unicode_grave_u {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LC(LS(U)) &kp N0 &kp N0 &kp F &kp N9 &kp ENTER>;
+            label = "UNICODE_GRAVE_U";
+        };
+
+        unicode_grave_e: unicode_grave_e {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LC(LS(U)) &kp N0 &kp N0 &kp E &kp N8 &kp ENTER>;
+            label = "UNICODE_GRAVE_E";
+        };
+
+        unicode_grave_i: unicode_grave_i {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LC(LS(U)) &kp N0 &kp N0 &kp E &kp C &kp ENTER>;
+            label = "UNICODE_GRAVE_I";
+        };
+
+        unicode_grave_o: unicode_grave_o {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LC(LS(U)) &kp N0 &kp N0 &kp F &kp NUMBER_2 &kp ENTER>;
+            label = "UNICODE_GRAVE_O";
+        };
+
+        unicode_eur_sym: unicode_eur_sym {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LC(LS(U)) &kp NUMBER_2 &kp N0 &kp A &kp C &kp ENTER>;
+            label = "UNICODE_EUR_SYM";
+        };
+
+        unicode_shrug_kao: unicode_shrug_kao {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LC(LS(U)) &kp N0 &kp NUMBER_2 &kp C &kp N9 &kp ENTER &kp BACKSLASH &kp UNDERSCORE &kp LEFT_PARENTHESIS &kp LC(LS(U)) &kp NUMBER_3 &kp N0 &kp C &kp NUMBER_4 &kp ENTER &kp RIGHT_PARENTHESIS &kp UNDERSCORE &kp SLASH &kp LS(LC(U)) &kp N0 &kp NUMBER_2 &kp C &kp N9 &kp ENTER>;
+            label = "UNICODE_SHRUG_KAO";
+        };
     };
 
     /* Base-layer combos retained from the private layout. */
@@ -299,10 +348,10 @@
 
         uni_layer {
             bindings = <
-&none  &none  &none           &none      &none          &none          &none          &none  &none  &none
-&none  &none  &none           &none      &none          &none          &none          &none  &none  &none
-&none  &none  &none           &none      &none          &none          &none          &none  &none  &none
-              &kp LEFT_SHIFT  &kp SPACE  &u_lt 1 TAB    &u_lt 2 ENTER  &kp BACKSPACE  &to 0
+&none               &none             &none           &none      &none          &none          &none          &unicode_grave_u  &none             &none
+&unicode_grave_a    &none             &none           &none      &none          &none          &none          &unicode_grave_e  &unicode_grave_i  &unicode_grave_o
+&unicode_shrug_kao  &unicode_eur_sym  &none           &none      &none          &none          &none          &none             &none             &none
+                                      &kp LEFT_SHIFT  &kp SPACE  &u_lt 1 TAB    &u_lt 2 ENTER  &kp BACKSPACE  &to 0
             >;
 
             label = "Unicode";
